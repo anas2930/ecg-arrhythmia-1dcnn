@@ -1,4 +1,4 @@
-# ECG Arrhythmia Classification — 1D CNN (MIT-BIH)
+# ECG Arrhythmia Classification 1D CNN (MIT-BIH)
 
 1D CNN for AAMI 5-class beat classification (N/S/V/F, Q dropped) on the 
 MIT-BIH Arrhythmia Database.
