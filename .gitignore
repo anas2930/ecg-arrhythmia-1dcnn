@@ -1,0 +1,6 @@
+*.npy
+DATA_DIR/
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env
